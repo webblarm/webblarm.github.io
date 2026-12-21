@@ -1,0 +1,17 @@
+﻿kontroll,andel_procent,antal_av_79,forklaring
+DMARC stoppar inte falska mejl (saknas eller p=none),91,72,28 % saknar DMARC och 63 % har p=none
+DMARC saknas helt,28,22,
+DMARC p=none (bara övervakning),63,50,
+DMARC quarantine eller reject,9,7,
+SPF saknas,19,15,
+Content-Security-Policy saknas,72,57,
+Referrer-Policy saknas,89,70,
+Skydd mot inbäddning saknas (X-Frame-Options eller frame-ancestors),53,42,
+HSTS saknas,44,35,
+X-Content-Type-Options saknas,47,37,
+Minst tre av fem säkerhetshuvuden saknas,56,44,fem huvuden mättes
+Tillägg i version med offentligt känd lucka,6,5,ytterligare 6 % troliga träffar
+Giltigt certifikat,96,76,
+Plattform Shopify,23,18,
+Plattform WordPress (ofta med WooCommerce),22,17,
+Plattform Squarespace,8,6,

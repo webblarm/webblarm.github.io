@@ -1,0 +1,312 @@
+typ;kod;namn;kort;lan;doman;mx;dmarc;niva;p;sp;pct;spf_antal;spf_slut
+kommun;0114;Upplands Väsby kommun;Upplands Väsby;Stockholms län;upplandsvasby.se;True;"v=DMARC1; p=none; rua=mailto:DMARC-Reports@upplandsvasby.se;";none;none;;;1;-all
+kommun;0115;Vallentuna kommun;Vallentuna;Stockholms län;vallentuna.se;True;"v=DMARC1; p=reject; rua=mailto:dmarc-reports@vallentuna.se";reject;reject;;;1;~all
+kommun;0117;Österåker kommun;Österåker;Stockholms län;osteraker.se;True;"v=DMARC1; p=none";none;none;;;1;~all
+kommun;0120;Värmdö kommun;Värmdö;Stockholms län;varmdo.se;True;"v=DMARC1; p=reject; rua=mailto:mhsrytxylg@rua.powerdmarc.com; ruf=mailto:mhsrytxylg@ruf.powerdmarc.com; fo=1;";reject;reject;;;1;-all
+kommun;0123;Järfälla kommun;Järfälla;Stockholms län;jarfalla.se;True;"v=DMARC1; p=none; rua=mailto:11797a60f2@rua.easydmarc.eu; ruf=mailto:11797a60f2@ruf.easydmarc.eu; fo=1";none;none;;;1;~all
+kommun;0125;Ekerö kommun;Ekerö;Stockholms län;ekero.se;True;"v=DMARC1; p=reject; rua=mailto:427zcdq87i@rua.powerdmarc.com; ruf=mailto:dmarcforensic@ekero.se; fo=1;";reject;reject;;;1;~all
+kommun;0126;Huddinge kommun;Huddinge;Stockholms län;huddinge.se;True;"v=DMARC1; p=none; rua=mailto:dmarc@huddinge.se; ruf=mailto:dmarc@huddinge.se;";none;none;;;1;-all
+kommun;0127;Botkyrka kommun;Botkyrka;Stockholms län;botkyrka.se;True;"v=DMARC1; p=none; rua=mailto:spam@botkyrka.se; ruf=mailto:spam@botkyrka.se";none;none;;;1;-all
+kommun;0128;Salem kommun;Salem;Stockholms län;salem.se;True;"v=DMARC1; p=none; rua=mailto:dmarc-reports@salem.se";none;none;;;1;~all
+kommun;0136;Haninge kommun;Haninge;Stockholms län;haninge.se;True;"v=DMARC1; p=quarantine; rua=mailto:dmarc-rua@haninge.se";quarantine;quarantine;;;1;-all
+kommun;0138;Tyresö kommun;Tyresö;Stockholms län;tyreso.se;True;"v=DMARC1; p=none; rua=mailto:17pic29zex@rua.powerdmarc.com; ruf=mailto:dmarcforensic@tyreso.se; fo=1";none;none;;;1;-all
+kommun;0139;Upplands-Bro kommun;Upplands-Bro;Stockholms län;upplands-bro.se;True;"v=DMARC1; p=quarantine; pct=100; rua=mailto:dmarc.rua@upplands-bro.se; ruf=mailto:dmarc.ruf@upplands-bro.se; sp=none; aspf=r;";quarantine;quarantine;none;100;1;-all
+kommun;0140;Nykvarn kommun;Nykvarn;Stockholms län;nykvarn.se;True;"v=DMARC1; p=quarantine; rua=mailto:dmarc_agg@vali.email; adkim=r; aspf=r";quarantine;quarantine;;;1;~all
+kommun;0160;Täby kommun;Täby;Stockholms län;taby.se;True;"v=DMARC1; p=quarantine; rua=mailto:repagg@taby.se,mailto:dmarc_agg@vali.email;";quarantine;quarantine;;;1;-all
+kommun;0162;Danderyd kommun;Danderyd;Stockholms län;danderyd.se;True;"v=DMARC1; p=reject; rua=mailto:6u04tho8@rua.excedo.services,mailto:dmarcreports@danderyd.se;";reject;reject;;;1;-all
+kommun;0163;Sollentuna kommun;Sollentuna;Stockholms län;sollentuna.se;True;"v=DMARC1;p=reject;rua=mailto:66534d2286@rua.easydmarc.eu;ruf=mailto:66534d2286@ruf.easydmarc.eu;fo=1;";reject;reject;;;1;-all
+kommun;0180;Stockholm kommun;Stockholm;Stockholms län;stockholm.se;True;"v=DMARC1;p=reject;rua=mailto:dmarc_agg@vali.email,mailto:Funktion.SLK.ruadmarc@stockholm.se";reject;reject;;;1;~all
+kommun;0181;Södertälje kommun;Södertälje;Stockholms län;sodertalje.se;True;"v=DMARC1; p=quarantine; rua=mailto:xvifwduh@ag.eu.dmarcian.com; ruf=mailto:xvifwduh@fr.eu.dmarcian.com;";quarantine;quarantine;;;1;-all
+kommun;0182;Nacka kommun;Nacka;Stockholms län;nacka.se;True;"v=DMARC1; p=none; rua=mailto:dmarc_agg@vali.email,mailto:dmarc_report@nacka.se; ruf=mailto:dmarc_authfail@nacka.se";none;none;;;1;~all
+kommun;0183;Sundbyberg kommun;Sundbyberg;Stockholms län;sundbyberg.se;True;"v=DMARC1; p=reject; rua=mailto:rshtdg0d@ag.eu.dmarcadvisor.com;";reject;reject;;;1;-all
+kommun;0184;Solna kommun;Solna;Stockholms län;solna.se;True;"v=DMARC1; p=reject; rua=mailto:798d96390f@rua.easydmarc.eu; ruf=mailto:798d96390f@ruf.easydmarc.eu; fo=1; adkim=s;";reject;reject;;;1;-all
+kommun;0186;Lidingö kommun;Lidingö;Stockholms län;lidingo.se;True;"v=DMARC1; p=quarantine; pct=100; rua=mailto:dmarcreport@lidingo.se;ruf=mailto:dmarcreport@lidingo.se; fo=1";quarantine;quarantine;;100;1;-all
+kommun;0187;Vaxholm kommun;Vaxholm;Stockholms län;vaxholm.se;True;"v=DMARC1; p=none";none;none;;;1;~all
+kommun;0188;Norrtälje kommun;Norrtälje;Stockholms län;norrtalje.se;True;"v=DMARC1; p=quarantine; rua=mailto:dmarc_rua@lets-secure.eu; ruf=mailto:dmarcforensic@norrtalje.se";quarantine;quarantine;;;1;-all
+kommun;0191;Sigtuna kommun;Sigtuna;Stockholms län;sigtuna.se;True;"v=DMARC1; p=none; rua=mailto:dmarcreport@sigtuna.se";none;none;;;1;-all
+kommun;0192;Nynäshamn kommun;Nynäshamn;Stockholms län;nynashamn.se;True;"v=DMARC1; p=reject; pct=100; rua=mailto:dmarc-report@nynashamn.se";reject;reject;;100;1;~all
+kommun;0305;Håbo kommun;Håbo;Uppsala län;habo.se;True;"v=DMARC1; p=quarantine; rua=mailto:81brzmvf@ag.eu.dmarcadvisor.com; ruf=mailto:81brzmvf@fr.eu.dmarcadvisor.com";quarantine;quarantine;;;1;-all
+kommun;0319;Älvkarleby kommun;Älvkarleby;Uppsala län;alvkarleby.se;True;"v=DMARC1; p=reject;";reject;reject;;;1;-all
+kommun;0330;Knivsta kommun;Knivsta;Uppsala län;knivsta.se;True;"v=DMARC1; p=none; rua=mailto:dmarc@knivsta.se";none;none;;;1;-all
+kommun;0331;Heby kommun;Heby;Uppsala län;heby.se;True;"v=DMARC1; p=none; rua=mailto:dmarc@heby.se";none;none;;;1;-all
+kommun;0360;Tierp kommun;Tierp;Uppsala län;tierp.se;True;"v=DMARC1;p=reject;";reject;reject;;;1;-all
+kommun;0380;Uppsala kommun;Uppsala;Uppsala län;uppsala.se;True;"v=DMARC1;p=reject;rua=mailto:6486de2058c67@ag.dmarcly.com;ruf=mailto:6486de2058c67@fo.dmarcly.com;sp=none;pct=100;fo=1;";reject;reject;none;100;1;~all
+kommun;0381;Enköping kommun;Enköping;Uppsala län;enkoping.se;True;"v=DMARC1;p=quarantine;pct=75;fo=1;ri=3600;aspf=r;rua=mailto:d57a0f87@dmarc.mailgun.org,mailto:043acb7c@inbox.ondmarc.com,mailto:re+v9ywcsankyq@dmarc.postmarkapp.com;ruf=mailto:d57a0f87@dmarc.mailgun.org,mailto:043acb7c@inbox.ondmarc.com,mailto:dmarc@enkoping.se;";quarantine;quarantine;;75;1;-all
+kommun;0382;Östhammar kommun;Östhammar;Uppsala län;osthammar.se;True;"v=DMARC1; p=reject;";reject;reject;;;1;-all
+kommun;0428;Vingåker kommun;Vingåker;Södermanlands län;vingaker.se;True;"v=DMARC1; p=reject; rua=mailto:usqqfkma@ag.eu.dmarcadvisor.com;";reject;reject;;;1;~all
+kommun;0461;Gnesta kommun;Gnesta;Södermanlands län;gnesta.se;True;"v=DMARC1; p=quarantine; rua=mailto:dmarc@markydot.uriports.com; ruf=mailto:dmarc@markydot.uriports.com; fo=1:d:s";quarantine;quarantine;;;1;-all
+kommun;0480;Nyköping kommun;Nyköping;Södermanlands län;nykoping.se;True;"v=DMARC1; p=none; pct=100; rua=mailto:dmarc.monitor@nykoping.se";none;none;;100;1;~all
+kommun;0481;Oxelösund kommun;Oxelösund;Södermanlands län;oxelosund.se;True;"v=DMARC1; p=none; pct=100; rua=mailto:dmarc.monitor@nykoping.se";none;none;;100;1;~all
+kommun;0482;Flen kommun;Flen;Södermanlands län;flen.se;True;"v=DMARC1; p=quarantine; pct=50; rua=mailto:dmarc@flen.se";quarantine;quarantine;;50;1;~all
+kommun;0483;Katrineholm kommun;Katrineholm;Södermanlands län;katrineholm.se;True;"v=DMARC1; p=none; rua=mailto:dmarc_agg@vali.email,mailto:dmarc@katrineholm.se; ruf=mailto:dmarc@katrineholm.se";none;none;;;1;-all
+kommun;0484;Eskilstuna kommun;Eskilstuna;Södermanlands län;eskilstuna.se;True;"v=DMARC1; p=reject; pct=100; rua=mailto:dmarc@eskilstuna.se; adkim=r; aspf=r";reject;reject;;100;1;~all
+kommun;0486;Strängnäs kommun;Strängnäs;Södermanlands län;strangnas.se;True;"v=DMARC1;p=quarantine;pct=1;rua=mailto:jqdmbyfz@ag.eu.dmarcadvisor.com";quarantine;quarantine;;1;1;-all
+kommun;0488;Trosa kommun;Trosa;Södermanlands län;trosa.se;True;"v=DMARC1; p=quarantine; rua=mailto:security@trosa.se; ruf=mailto:security@trosa.se; sp=quarantine; ri=86400";quarantine;quarantine;quarantine;;1;~all
+kommun;0509;Ödeshög kommun;Ödeshög;Östergötlands län;odeshog.se;True;"v=DMARC1;p=quarantine;rua=mailto:mailsystem@itsam.se;ruf=mailto:mailsystem@itsam.se";quarantine;quarantine;;;1;-all
+kommun;0512;Ydre kommun;Ydre;Östergötlands län;ydre.se;True;"v=DMARC1;p=quarantine;rua=mailto:mailsystem@itsam.se;ruf=mailto:mailsystem@itsam.se";quarantine;quarantine;;;1;-all
+kommun;0513;Kinda kommun;Kinda;Östergötlands län;kinda.se;True;"v=DMARC1;p=none;rua=mailto:26cedc3a@in.mailhardener.com";none;none;;;1;~all
+kommun;0560;Boxholm kommun;Boxholm;Östergötlands län;boxholm.se;True;"v=DMARC1;p=quarantine;rua=mailto:mailsystem@itsam.se;ruf=mailto:mailsystem@itsam.se";quarantine;quarantine;;;1;-all
+kommun;0561;Åtvidaberg kommun;Åtvidaberg;Östergötlands län;atvidaberg.se;True;"v=DMARC1;p=quarantine;rua=mailto:mailsystem@itsam.se;ruf=mailto:mailsystem@itsam.se";quarantine;quarantine;;;1;-all
+kommun;0562;Finspång kommun;Finspång;Östergötlands län;finspang.se;True;"v=DMARC1; p=none; rua=mailto:dchcfpxs@ag.eu.dmarcian.com;";none;none;;;1;-all
+kommun;0563;Valdemarsvik kommun;Valdemarsvik;Östergötlands län;valdemarsvik.se;True;"v=DMARC1; p=none; rua=mailto:it-enheten@valdemarsvik.se; ruf=mailto:it-enheten@valdemarsvik.se;";none;none;;;1;~all
+kommun;0580;Linköping kommun;Linköping;Östergötlands län;linkoping.se;True;"v=DMARC1; p=reject; rua=mailto:ccc891f284224083acde579899de50ae@dmarc-reports.cloudflare.net,mailto:dmarc-rua@linkoping.se; ruf=mailto:dmarc-ruf@linkoping.se; sp=reject;";reject;reject;reject;;1;~all
+kommun;0581;Norrköping kommun;Norrköping;Östergötlands län;norrkoping.se;True;"v=DMARC1;p=reject;rua=mailto:rua@norrkoping.se;ruf=mailto:ruf@norrkoping.se;fo=1";reject;reject;;;1;-all
+kommun;0582;Söderköping kommun;Söderköping;Östergötlands län;soderkoping.se;True;"v=DMARC1; p=reject; rua=mailto:postmaster@soderkoping.se;sp=none";reject;reject;none;;1;~all
+kommun;0583;Motala kommun;Motala;Östergötlands län;motala.se;True;"v=DMARC1; p=reject; rua=mailto:dmarc_agg@motala.se; ruf=mailto:dmarc_afrf@motala.se; fo=1";reject;reject;;;1;-all
+kommun;0584;Vadstena kommun;Vadstena;Östergötlands län;vadstena.se;True;"v=DMARC1; p=none; rua=mailto:operations@mjolby.se; adkim=r; aspf=r";none;none;;;1;~all
+kommun;0586;Mjölby kommun;Mjölby;Östergötlands län;mjolby.se;True;"v=DMARC1; p=none; rua=mailto:operations@mjolby.se; adkim=r; aspf=r";none;none;;;1;-all
+kommun;0604;Aneby kommun;Aneby;Jönköpings län;aneby.se;True;"v=DMARC1;p=reject;sp=reject;pct=100;aspf=s;adkim=s;rua=mailto:dmarc_agg@vali.email;";reject;reject;reject;100;1;-all
+kommun;0617;Gnosjö kommun;Gnosjö;Jönköpings län;gnosjo.se;True;"v=DMARC1; p=reject; sp=none; pct=100; adkim=r; aspf=r; rua=mailto:dmarc-report@gnosjo.se,mailto:dmarc_agg@vali.email; ri=86400; fo=1;";reject;reject;none;100;1;-all
+kommun;0642;Mullsjö kommun;Mullsjö;Jönköpings län;mullsjo.se;True;"v=DMARC1; p=none; pct=100; rua=mailto:rua@mullsjo.se; ruf=mailto:ruf@mullsjo.se";none;none;;100;1;-all
+kommun;0643;Habo kommun;Habo;Jönköpings län;habokommun.se;True;"v=DMARC1; p=none; sp=none; rua=mailto:postmaster@habokommun.se; ruf=mailto:postmaster@habokommun.se; pct=100";none;none;none;100;1;-all
+kommun;0662;Gislaved kommun;Gislaved;Jönköpings län;gislaved.se;True;"v=DMARC1; p=reject; aspf=r; rua=mailto:rua_dmarc@gislaved.se,mailto:dmarc_rua@lets-secure.eu";reject;reject;;;1;-all
+kommun;0665;Vaggeryd kommun;Vaggeryd;Jönköpings län;vaggeryd.se;True;"v=DMARC1; p=reject; rua=mailto:d54tf3uy@rua.excedo.services;";reject;reject;;;1;-all
+kommun;0680;Jönköping kommun;Jönköping;Jönköpings län;jonkoping.se;True;"v=DMARC1; p=none; rua=mailto:postmaster@jonkoping.se;";none;none;;;1;~all
+kommun;0682;Nässjö kommun;Nässjö;Jönköpings län;nassjo.se;True;"v=DMARC1;p=reject;sp=reject;pct=100;aspf=s;adkim=s;rua=mailto:dmarc_agg@vali.email;";reject;reject;reject;100;1;-all
+kommun;0683;Värnamo kommun;Värnamo;Jönköpings län;varnamo.se;True;"v=DMARC1;p=reject;sp=reject;adkim=r;aspf=r;pct=100;fo=1;rf=afrf;ri=86400;rua=mailto:dmarc_agg@vali.email";reject;reject;reject;100;1;-all
+kommun;0684;Sävsjö kommun;Sävsjö;Jönköpings län;savsjo.se;True;"v=DMARC1;p=reject;sp=reject;pct=100;aspf=s;adkim=s;rua=mailto:dmarc_agg@vali.email;";reject;reject;reject;100;1;-all
+kommun;0685;Vetlanda kommun;Vetlanda;Jönköpings län;vetlanda.se;True;"v=DMARC1;p=reject;sp=reject;pct=100;aspf=s;adkim=s;rua=mailto:dmarc_agg@vali.email;";reject;reject;reject;100;1;-all
+kommun;0686;Eksjö kommun;Eksjö;Jönköpings län;eksjo.se;True;"v=DMARC1;p=reject;sp=reject;pct=100;aspf=s;adkim=s;rua=mailto:dmarc_agg@vali.email;";reject;reject;reject;100;1;-all
+kommun;0687;Tranås kommun;Tranås;Jönköpings län;tranas.se;True;"v=DMARC1; p=reject; sp=reject; rua=mailto:pkxt9p7q9u@rua.powerdmarc.com; ruf=mailto:pkxt9p7q9u@ruf.powerdmarc.com; fo=1;";reject;reject;reject;;1;-all
+kommun;0760;Uppvidinge kommun;Uppvidinge;Kronobergs län;uppvidinge.se;True;"v=DMARC1; p=quarantine; rua=mailto:dmarc_agg@vali.email,mailto:noc@uppcom.se";quarantine;quarantine;;;1;-all
+kommun;0761;Lessebo kommun;Lessebo;Kronobergs län;lessebo.se;True;"v=DMARC1; p=none; rua=mailto:dmarcreports@lessebo.se;";none;none;;;1;~all
+kommun;0763;Tingsryd kommun;Tingsryd;Kronobergs län;tingsryd.se;True;"v=DMARC1; p=none; rua=mailto:tkdmarc@tingsryd.se; ruf=mailto:tkdmarc@tingsryd.se; fo=1;";none;none;;;1;-all
+kommun;0764;Alvesta kommun;Alvesta;Kronobergs län;alvesta.se;True;"v=DMARC1; p=none; rua=mailto:dmarc.alvesta@alvesta.se; ruf=mailto:dmarc.alvesta@alvesta.se";none;none;;;1;-all
+kommun;0765;Älmhult kommun;Älmhult;Kronobergs län;almhult.se;True;"v=DMARC1; p=reject; rua=mailto:halon@almhult.se";reject;reject;;;1;-all
+kommun;0767;Markaryd kommun;Markaryd;Kronobergs län;markaryd.se;True;"v=DMARC1; p=none; rua=mailto:itsupport@markaryd.se";none;none;;;1;-all
+kommun;0780;Växjö kommun;Växjö;Kronobergs län;vaxjo.se;True;"v=DMARC1; p=none; pct=100; fo=1; rua=mailto:59bf74a2@inbox.ondmarc.com,mailto:dmarc_agg@vali.email,mailto:a21ce91a@in.mailhardener.com,mailto:dmarc.rua@vaxjo.se; ruf=mailto:59bf74a2@inbox.ondmarc.com,mailto:dmarc.ruf@vaxjo.se";none;none;;100;1;-all
+kommun;0781;Ljungby kommun;Ljungby;Kronobergs län;ljungby.se;True;"v=DMARC1; p=quarantine; pct=25; sp=none; rua=mailto:dmarc@ljungby.se";quarantine;quarantine;none;25;1;~all
+kommun;0821;Högsby kommun;Högsby;Kalmar län;hogsby.se;True;"v=DMARC1;p=none;rua=mailto:admin@hogsby.se;ruf=mailto:admin@hogsby.se;";none;none;;;1;-all
+kommun;0834;Torsås kommun;Torsås;Kalmar län;torsas.se;True;"v=DMARC1;p=reject;sp=reject;adkim=r;aspf=r;pct=100;fo=1;rf=afrf;ri=86400;rua=mailto:dmarc_agg@vali.email,mailto:dmarc@torsas.se;ruf=mailto:dmarc@torsas.se";reject;reject;reject;100;1;-all
+kommun;0840;Mörbylånga kommun;Mörbylånga;Kalmar län;morbylanga.se;True;"v=DMARC1; p=none; rua=mailto:dmarc@ldxtech.net";none;none;;;1;-all
+kommun;0860;Hultsfred kommun;Hultsfred;Kalmar län;hultsfred.se;True;"v=DMARC1;p=reject; rua=mailto:dmarca@hultsfred.se; ruf=mailto:dmarcf@hultsfred.se; fo=1";reject;reject;;;1;-all
+kommun;0861;Mönsterås kommun;Mönsterås;Kalmar län;monsteras.se;True;"v=DMARC1; p=quarantine; sp=quarantine; rua=mailto:dmarc@monsteras.se;";quarantine;quarantine;quarantine;;1;-all
+kommun;0862;Emmaboda kommun;Emmaboda;Kalmar län;emmaboda.se;True;"v=DMARC1; p=reject; rua=mailto:dmarc@emmaboda.se,mailto:dmarc_agg@vali.email; fo=1; pct=100;";reject;reject;;100;1;-all
+kommun;0880;Kalmar kommun;Kalmar;Kalmar län;kalmar.se;True;"v=DMARC1; p=reject; sp=none; rua=mailto:ipm7obg@ar.glockapps.com,mailto:dmarc@kalmar.se; ruf=mailto:ipm7obg@fr.glockapps.com,mailto:dmarc@kalmar.se; adkim=r; aspf=r; fo=1;";reject;reject;none;;1;-all
+kommun;0881;Nybro kommun;Nybro;Kalmar län;nybro.se;True;"v=DMARC1; p=none; rua=mailto:dmarc@nybro.se; ruf=mailto:dmarc@nybro.se; fo=1";none;none;;;1;-all
+kommun;0882;Oskarshamn kommun;Oskarshamn;Kalmar län;oskarshamn.se;True;"v=DMARC1; p=quarantine; rua=mailto:dmarc_agg@vali.email";quarantine;quarantine;;;1;-all
+kommun;0883;Västervik kommun;Västervik;Kalmar län;vastervik.se;True;"v=DMARC1; p=none; rua=mailto:dmarcreports@vastervik.se; ruf=mailto:dmarcreports@vastervik.se;";none;none;;;1;~all
+kommun;0884;Vimmerby kommun;Vimmerby;Kalmar län;vimmerby.se;True;"v=DMARC1; p=quarantine; rua=mailto:mailsystem@itsam.se; ruf=mailto:mailsystem@itsam.se; aspf=r";quarantine;quarantine;;;1;-all
+kommun;0885;Borgholm kommun;Borgholm;Kalmar län;borgholm.se;True;"v=DMARC1; p=none; rua=mailto:dmarc@ldxtech.net";none;none;;;1;-all
+kommun;0980;Gotland kommun;Gotland;Gotlands län;gotland.se;True;"v=DMARC1; p=none; rua=mailto:spam@gotland.se;";none;none;;;1;-all
+kommun;1060;Olofström kommun;Olofström;Blekinge län;olofstrom.se;True;"v=DMARC1;p=none;rua=mailto:rua_ruf@olofstrom.se;ruf=mailto:rua_ruf@olofstrom.se";none;none;;;1;-all
+kommun;1080;Karlskrona kommun;Karlskrona;Blekinge län;karlskrona.se;True;"v=DMARC1; p=reject; rua=mailto:cgsphudn@ag.eu.dmarcian.com;";reject;reject;;;1;-all
+kommun;1081;Ronneby kommun;Ronneby;Blekinge län;ronneby.se;True;"v=DMARC1; p=quarantine; sp=quarantine; aspf=r; rua=mailto:dmark@ronneby.se; ruf=mailto:dmark@ronneby.se;";quarantine;quarantine;quarantine;;1;-all
+kommun;1082;Karlshamn kommun;Karlshamn;Blekinge län;karlshamn.se;True;"v=DMARC1;p=quarantine;rua=mailto:aa7d9912c9@rua.easydmarc.eu;ruf=mailto:aa7d9912c9@ruf.easydmarc.eu;fo=1;";quarantine;quarantine;;;1;~all
+kommun;1083;Sölvesborg kommun;Sölvesborg;Blekinge län;solvesborg.se;True;"v=DMARC1; p=none; sp=none; rua=mailto:d6f94fm9qh@rua.powerdmarc.com; ruf=mailto:d6f94fm9qh@ruf.powerdmarc.com; t=n;";none;none;none;;1;-all
+kommun;1214;Svalöv kommun;Svalöv;Skåne län;svalov.se;True;"v=DMARC1; p=reject; rua=mailto:8rsmeiyw@rua.eu.dmarcmanager.app; ruf=mailto:8rsmeiyw@rua.eu.dmarcmanager.app;";reject;reject;;;1;-all
+kommun;1230;Staffanstorp kommun;Staffanstorp;Skåne län;staffanstorp.se;True;"v=DMARC1; p=quarantine; rua=mailto:dchcfpxs@ag.eu.dmarcian.com; sp=quarantine; fo=0:1;";quarantine;quarantine;quarantine;;1;~all
+kommun;1231;Burlöv kommun;Burlöv;Skåne län;burlov.se;True;"v=DMARC1; p=quarantine; rua=mailto:dchcfpxs@ag.eu.dmarcian.com; sp=quarantine; fo=0:1;";quarantine;quarantine;quarantine;;1;~all
+kommun;1233;Vellinge kommun;Vellinge;Skåne län;vellinge.se;True;"v=DMARC1; p=quarantine; rua=mailto:dmarc_agg@vali.email,mailto:dmarc-ruareports@vellinge.se";quarantine;quarantine;;;1;~all
+kommun;1256;Östra Göinge kommun;Östra Göinge;Skåne län;ostragoinge.se;True;"v=DMARC1; p=none; rua=mailto:dmarcreports@ostragoinge.se; ruf=mailto:dmarcreports@ostragoinge.se; fo=1; adkim=s; aspf=s";none;none;;;1;-all
+kommun;1257;Örkelljunga kommun;Örkelljunga;Skåne län;orkelljunga.se;True;"v=DMARC1; p=reject; rua=mailto:dmarc@ettit.se;";reject;reject;;;1;-all
+kommun;1260;Bjuv kommun;Bjuv;Skåne län;bjuv.se;True;"v=DMARC1; p=reject; rua=mailto:vscope@ettit.se;";reject;reject;;;1;-all
+kommun;1261;Kävlinge kommun;Kävlinge;Skåne län;kavlinge.se;True;"v=DMARC1; p=quarantine; rua=mailto:dchcfpxs@ag.eu.dmarcian.com; sp=quarantine; fo=0:1;";quarantine;quarantine;quarantine;;1;~all
+kommun;1262;Lomma kommun;Lomma;Skåne län;lomma.se;True;"v=DMARC1; p=reject; rua=mailto:cac89x3a@rua.excedo.services";reject;reject;;;1;-all
+kommun;1263;Svedala kommun;Svedala;Skåne län;svedala.se;True;"v=DMARC1; p=quarantine; rua=mailto:y6e7lkbn@ag.eu.dmarcadvisor.com;";quarantine;quarantine;;;1;-all
+kommun;1264;Skurup kommun;Skurup;Skåne län;skurup.se;True;"v=DMARC1; p=reject; rua=mailto:dmarc@skurup.se; ruf=mailto:dmarc@skurup.se; fo=1;";reject;reject;;;1;-all
+kommun;1265;Sjöbo kommun;Sjöbo;Skåne län;sjobo.se;True;"v=DMARC1; p=none; rua=mailto:dmarcreports@sjobo.se; ruf=mailto:dmarcreports@sjobo.se; fo=1; adkim=s; aspf=s";none;none;;;1;-all
+kommun;1266;Hörby kommun;Hörby;Skåne län;horby.se;True;"v=DMARC1; p=none; rua=mailto:dmarcreports@horby.se; ruf=mailto:dmarcreports@horby.se; fo=1; adkim=s; aspf=s";none;none;;;1;-all
+kommun;1267;Höör kommun;Höör;Skåne län;hoor.se;True;"v=DMARC1; p=none; rua=mailto:dmarcreports@hoor.se; ruf=mailto:dmarcreports@hoor.se; fo=1; adkim=s; aspf=s";none;none;;;1;-all
+kommun;1270;Tomelilla kommun;Tomelilla;Skåne län;tomelilla.se;True;"v=DMARC1; p=reject; rua=mailto:dmarc_agg@vali.email; pct=100; adkim=s; aspf=s";reject;reject;;100;1;-all
+kommun;1272;Bromölla kommun;Bromölla;Skåne län;bromolla.se;True;"v=DMARC1; p=none; rua=mailto:dmarcreports@bromolla.se; ruf=mailto:dmarcreports@bromolla.se; fo=1; adkim=s; aspf=s";none;none;;;1;-all
+kommun;1273;Osby kommun;Osby;Skåne län;osby.se;True;"v=DMARC1; p=none; rua=mailto:dmarcreports@osby.se; ruf=mailto:dmarcreports@osby.se; fo=1; adkim=s; aspf=s";none;none;;;1;-all
+kommun;1275;Perstorp kommun;Perstorp;Skåne län;perstorp.se;True;"v=DMARC1; p=reject; rua=mailto:dmarc@ettit.se;";reject;reject;;;1;-all
+kommun;1276;Klippan kommun;Klippan;Skåne län;klippan.se;True;"v=DMARC1; p=reject; rua=mailto:postmaster@klippan.se; pct=100";reject;reject;;100;1;-all
+kommun;1277;Åstorp kommun;Åstorp;Skåne län;astorp.se;True;"v=DMARC1; p=reject; rua=mailto:dmarc@ettit.se;";reject;reject;;;1;-all
+kommun;1278;Båstad kommun;Båstad;Skåne län;bastad.se;True;"v=DMARC1; p=reject; rua=mailto:ccyj9lt4@rua.excedo.services";reject;reject;;;1;-all
+kommun;1280;Malmö kommun;Malmö;Skåne län;malmo.se;True;"v=DMARC1; p=reject; sp=reject; pct=100; rua=mailto:dmarc@malmo.se; ruf=mailto:dmarc@malmo.se; fo=1";reject;reject;reject;100;1;-all
+kommun;1281;Lund kommun;Lund;Skåne län;lund.se;True;"v=DMARC1; p=reject; rua=mailto:oircpywz@ag.eu.dmarcadvisor.com;";reject;reject;;;1;-all
+kommun;1282;Landskrona kommun;Landskrona;Skåne län;landskrona.se;True;"v=DMARC1; p=quarantine; pct=100";quarantine;quarantine;;100;1;-all
+kommun;1283;Helsingborg kommun;Helsingborg;Skåne län;helsingborg.se;True;"v=DMARC1;p=reject;sp=reject;pct=100;adkim=r;aspf=r;fo=1;rua=mailto:dmarcspam@helsingborg.se;ruf=mailto:dmarcspam@helsingborg.se";reject;reject;reject;100;1;~all
+kommun;1284;Höganäs kommun;Höganäs;Skåne län;hoganas.se;True;"v=DMARC1; p=none; rua=mailto:dmarca@hoganas.se; adkim=s; aspf=s; ri=86400;";none;none;;;1;-all
+kommun;1285;Eslöv kommun;Eslöv;Skåne län;eslov.se;True;"v=DMARC1; p=reject; sp=reject; rua=mailto:3m7b99zgzo@rua.powerdmarc.com; ruf=mailto:dmarcforensic@eslov.se; fo=1;";reject;reject;reject;;1;~all
+kommun;1286;Ystad kommun;Ystad;Skåne län;ystad.se;True;"v=DMARC1; p=reject; sp=none; adkim=s; aspf=s; rf=afrf; pct=100; ri=86400";reject;reject;none;100;1;-all
+kommun;1287;Trelleborg kommun;Trelleborg;Skåne län;trelleborg.se;True;"v=DMARC1; p=reject; rua=mailto:dmarc@trelleborg.se,mailto:j0uj4ya6@ag.eu.dmarcadvisor.com; ruf=mailto:j0uj4ya6@fr.eu.dmarcadvisor.com;";reject;reject;;;1;-all
+kommun;1290;Kristianstad kommun;Kristianstad;Skåne län;kristianstad.se;True;"v=DMARC1; p=quarantine; rua=mailto:rbsq2xgx@ag.eu.dmarcadvisor.com;";quarantine;quarantine;;;1;-all
+kommun;1291;Simrishamn kommun;Simrishamn;Skåne län;simrishamn.se;True;"v=DMARC1; p=reject; rua=mailto:dmarc_agg@vali.email; pct=100; adkim=s; aspf=s";reject;reject;;100;1;-all
+kommun;1292;Ängelholm kommun;Ängelholm;Skåne län;engelholm.se;True;"v=DMARC1; p=reject; sp=reject; rua=mailto:dovnf32gs9@rua.powerdmarc.com; ruf=mailto:dovnf32gs9@ruf.powerdmarc.com;";reject;reject;reject;;1;~all
+kommun;1293;Hässleholm kommun;Hässleholm;Skåne län;hassleholm.se;True;"v=DMARC1; p=reject; rua=mailto:fuh8pqzsj5@rua.powerdmarc.com; ruf=mailto:fuh8pqzsj5@ruf.powerdmarc.com; fo=1; t=n;";reject;reject;;;1;-all
+kommun;1315;Hylte kommun;Hylte;Hallands län;hylte.se;True;"v=DMARC1; p=none;";none;none;;;1;-all
+kommun;1380;Halmstad kommun;Halmstad;Hallands län;halmstad.se;True;"v=DMARC1; p=reject; rua=mailto:devnull@halmstad.se";reject;reject;;;1;-all
+kommun;1381;Laholm kommun;Laholm;Hallands län;laholm.se;True;"v=DMARC1;p=reject;rua=mailto:1vjtnjer@ag.eu.dmarcian.com;ruf=mailto:1vjtnjer@fr.eu.dmarcian.com;sp=reject;fo=1;pct=100;adkim=s;aspf=s;";reject;reject;reject;100;1;-all
+kommun;1382;Falkenberg kommun;Falkenberg;Hallands län;falkenberg.se;True;"v=DMARC1; p=none;";none;none;;;1;-all
+kommun;1383;Varberg kommun;Varberg;Hallands län;varberg.se;True;"v=DMARC1; p=reject; rua=mailto:dmarc@varberg.se";reject;reject;;;1;-all
+kommun;1384;Kungsbacka kommun;Kungsbacka;Hallands län;kungsbacka.se;True;"v=DMARC1; p=quarantine; adkim=r; aspf=r";quarantine;quarantine;;;1;-all
+kommun;1401;Härryda kommun;Härryda;Västra Götalands län;harryda.se;True;"v=DMARC1; p=quarantine; sp=quarantine; pct=10; rua=mailto:dmarc.rua@harryda.se; ruf=mailto:dmarc.ruf@harryda.se; fo=1";quarantine;quarantine;quarantine;10;1;-all
+kommun;1402;Partille kommun;Partille;Västra Götalands län;partille.se;True;"v=DMARC1; p=quarantine; rua=mailto:dmarc-aggregated@partille.se; ruf=mailto:dmarc-forensic@partille.se; fo=1;";quarantine;quarantine;;;1;-all
+kommun;1407;Öckerö kommun;Öckerö;Västra Götalands län;ockero.se;True;;saknas;;;;1;~all
+kommun;1415;Stenungsund kommun;Stenungsund;Västra Götalands län;stenungsund.se;True;"v=DMARC1; p=quarantine; rua=mailto:dmarc-stenungsundse@agdiwo.com; ruf=mailto:dmarc-stenungsundse@agdiwo.com";quarantine;quarantine;;;1;-all
+kommun;1419;Tjörn kommun;Tjörn;Västra Götalands län;tjorn.se;True;"v=DMARC1; p=reject; rua=mailto:xiisj2bt@ag.eu.dmarcadvisor.com,mailto:dmarc-tjornse@agdiwo.com; ruf=mailto:dmarc-tjornse@agdiwo.com;";reject;reject;;;1;-all
+kommun;1421;Orust kommun;Orust;Västra Götalands län;orust.se;True;"v=DMARC1; p=none; fo=1; rua=mailto:dmarc@orust.se; ruf=mailto:dmarc@orust.se;";none;none;;;1;~all
+kommun;1427;Sotenäs kommun;Sotenäs;Västra Götalands län;sotenas.se;True;"v=DMARC1; p=reject; pct=100; rua=mailto:rua@sml-it.se;";reject;reject;;100;1;-all
+kommun;1430;Munkedal kommun;Munkedal;Västra Götalands län;munkedal.se;True;"v=DMARC1; p=reject; pct=100; rua=mailto:rua@sml-it.se;";reject;reject;;100;1;-all
+kommun;1435;Tanum kommun;Tanum;Västra Götalands län;tanum.se;True;"v=DMARC1; p=reject; sp=reject; rua=mailto:dmarc-rua@tanum.se; ruf=mailto:dmarc-ruf@tanum.se; ri=86400;";reject;reject;reject;;1;-all
+kommun;1438;Dals-Ed kommun;Dals-Ed;Västra Götalands län;dalsed.se;True;"v=DMARC1; p=reject; rua=mailto:85c60778a3eb428f94a5c71dc163c109@dmarc-reports.cloudflare.net";reject;reject;;;1;-all
+kommun;1439;Färgelanda kommun;Färgelanda;Västra Götalands län;fargelanda.se;True;"v=DMARC1; p=reject; rua=mailto:315fe849716247e9a31d94f1d3cc538b@dmarc-reports.cloudflare.net,mailto:dmarc-feedback@fargelanda.se; ruf=mailto:dmarc-reports@fargelanda.se";reject;reject;;;1;-all
+kommun;1440;Ale kommun;Ale;Västra Götalands län;ale.se;True;"v=DMARC1; p=none; rua=mailto:dmarc_agg@vali.email";none;none;;;1;-all
+kommun;1441;Lerum kommun;Lerum;Västra Götalands län;lerum.se;True;"v=DMARC1; p=reject; rua=mailto:dmarc.rua@lerum.se; ruf=mailto:dmarc.ruf@lerum.se; fo=1; aspf=r; adkim=r";reject;reject;;;1;-all
+kommun;1442;Vårgårda kommun;Vårgårda;Västra Götalands län;vargarda.se;True;"v=DMARC1; p=none; pct=100";none;none;;100;1;-all
+kommun;1443;Bollebygd kommun;Bollebygd;Västra Götalands län;bollebygd.se;True;"v=DMARC1;p=none;sp=none;pct=100;rua=mailto:dmarc_agg@vali.email;ruf=mailto:itkontoret@bollebygd.se;ri=86400;aspf=s;adkim=s;fo=1";none;none;none;100;1;-all
+kommun;1444;Grästorp kommun;Grästorp;Västra Götalands län;grastorp.se;True;"v=DMARC1;p=reject";reject;reject;;;1;-all
+kommun;1445;Essunga kommun;Essunga;Västra Götalands län;essunga.se;True;"v=DMARC1;p=reject";reject;reject;;;1;-all
+kommun;1446;Karlsborg kommun;Karlsborg;Västra Götalands län;karlsborg.se;True;"v=DMARC1; p=reject; rua=mailto:dmarc_agg@vali.email; pct=0";reject;reject;;0;1;-all
+kommun;1447;Gullspång kommun;Gullspång;Västra Götalands län;gullspang.se;True;"v=DMARC1; p=reject; pct=100; ruf=mailto:dmarcmtg1@toreboda.se; rua=mailto:dmarcmtg1@toreboda.se; adkim=s; aspf=s";reject;reject;;100;1;-all
+kommun;1452;Tranemo kommun;Tranemo;Västra Götalands län;tranemo.se;True;"v=DMARC1; p=none; rua=mailto:dmarctest@samkom.se";none;none;;;1;-all
+kommun;1460;Bengtsfors kommun;Bengtsfors;Västra Götalands län;bengtsfors.se;True;"v=DMARC1; p=none; rua=mailto:dmarc@bengtsfors.se";none;none;;;1;-all
+kommun;1461;Mellerud kommun;Mellerud;Västra Götalands län;mellerud.se;True;;saknas;;;;1;-all
+kommun;1462;Lilla Edet kommun;Lilla Edet;Västra Götalands län;lillaedet.se;True;"v=DMARC1; p=quarantine; rua=mailto:dmarc-lillaedetse@agdiwo.com; ruf=mailto:dmarc-lillaedetse@agdiwo.com";quarantine;quarantine;;;1;-all
+kommun;1463;Mark kommun;Mark;Västra Götalands län;mark.se;True;"v=DMARC1; p=reject; rua=mailto:secalert@mark.se; ruf=mailto:secalert@mark.se;";reject;reject;;;1;-all
+kommun;1465;Svenljunga kommun;Svenljunga;Västra Götalands län;svenljunga.se;True;"v=DMARC1;p=reject;sp=reject;pct=100;rua=mailto:dmarc-rua@svcs.svlj.net,mailto:dmarc_rua@lets-secure.eu;ruf=mailto:dmarc-ruf@svcs.svlj.net;ri=86400;aspf=s;adkim=s;fo=1;";reject;reject;reject;100;1;-all
+kommun;1466;Herrljunga kommun;Herrljunga;Västra Götalands län;herrljunga.se;True;"v=DMARC1; p=none; pct=100";none;none;;100;1;-all
+kommun;1470;Vara kommun;Vara;Västra Götalands län;vara.se;True;"v=DMARC1; p=none; rua=mailto:dmarc@vara.se, mailto:re+mkqxpihjowp@dmarc.postmarkapp.com; ruf=mailto:dmarc@vara.se, mailto:erpmskup@fr.dmarcian-eu.com; sp=quarantine; aspf=r; fo=1";none;none;quarantine;;1;-all
+kommun;1471;Götene kommun;Götene;Västra Götalands län;gotene.se;True;"v=DMARC1;p=reject";reject;reject;;;1;-all
+kommun;1472;Tibro kommun;Tibro;Västra Götalands län;tibro.se;True;"v=DMARC1; p=reject; rua=mailto:dmarc_agg@vali.email; pct=0";reject;reject;;0;1;-all
+kommun;1473;Töreboda kommun;Töreboda;Västra Götalands län;toreboda.se;True;"v=DMARC1; p=reject; pct=100; ruf=mailto:dmarcmtg1@toreboda.se; rua=mailto:dmarcmtg1@toreboda.se; adkim=s; aspf=s";reject;reject;;100;1;-all
+kommun;1480;Göteborg kommun;Göteborg;Västra Götalands län;goteborg.se;True;"v=DMARC1; p=none; rua=mailto:6fd3j0co@ag.eu.dmarcian.com";none;none;;;1;-all
+kommun;1481;Mölndal kommun;Mölndal;Västra Götalands län;molndal.se;True;"v=DMARC1; p=reject; rua=mailto:dmarcreports@molndal.se; ruf=mailto:dmarcreports@molndal.se; fo=1;";reject;reject;;;1;-all
+kommun;1482;Kungälv kommun;Kungälv;Västra Götalands län;kungalv.se;True;"v=DMARC1; p=quarantine; rua=mailto:dmarc-kungalvse@agdiwo.com; ruf=mailto:dmarc-kungalvse@agdiwo.com";quarantine;quarantine;;;1;-all
+kommun;1484;Lysekil kommun;Lysekil;Västra Götalands län;lysekil.se;True;"v=DMARC1; p=reject; pct=100; rua=mailto:rua@sml-it.se;";reject;reject;;100;1;-all
+kommun;1485;Uddevalla kommun;Uddevalla;Västra Götalands län;uddevalla.se;True;"v=DMARC1; p=quarantine; pct=100; ruf=mailto:dmarc-forensic@uddevalla.se; fo=1; rua=mailto:dmarc-report@uddevalla.se; adkim=s; aspf=s";quarantine;quarantine;;100;1;-all
+kommun;1486;Strömstad kommun;Strömstad;Västra Götalands län;stromstad.se;True;"v=DMARC1; p=none; rua=mailto:dmarc@stromstad.se,mailto:dmarc@inbound.flowmailer.net; ruf=mailto:dmarc@stromstad.se,mailto:dmarc@inbound.flowmailer.net; fo=1";none;none;;;1;-all
+kommun;1487;Vänersborg kommun;Vänersborg;Västra Götalands län;vanersborg.se;True;"v=DMARC1; p=quarantine; pct=100; rua=mailto:dmarc@vanersborg.se";quarantine;quarantine;;100;1;-all
+kommun;1488;Trollhättan kommun;Trollhättan;Västra Götalands län;trollhattan.se;True;"v=DMARC1; p=quarantine; sp=reject; pct=10; fo=1; rua=mailto:62305b3ec0b28@ag.eu.dmarcly.com; ruf=mailto:62305b3ec0b28@fo.eu.dmarcly.com";quarantine;quarantine;reject;10;1;~all
+kommun;1489;Alingsås kommun;Alingsås;Västra Götalands län;alingsas.se;True;"v=DMARC1; p=none; sp=none; pct=100; rua=mailto:re+iufjusyyc00@dmarc.postmarkapp.com;";none;none;none;100;1;-all
+kommun;1490;Borås kommun;Borås;Västra Götalands län;boras.se;True;"v=DMARC1;p=reject;fo=1;rua=mailto:dmarc_rua@emaildefense.proofpoint.com;ruf=mailto:dmarc_ruf@emaildefense.proofpoint.com";reject;reject;;;1;-all
+kommun;1491;Ulricehamn kommun;Ulricehamn;Västra Götalands län;ulricehamn.se;True;"v=DMARC1; p=none; rua=mailto:dmarctest@samkom.se";none;none;;;1;-all
+kommun;1492;Åmål kommun;Åmål;Västra Götalands län;amal.se;True;"v=DMARC1; p=reject; pct=100; fo=1; ri=3600; rua=mailto:fa54105b@dmarc.mailgun.org,mailto:9e4786c9@inbox.ondmarc.com,mailto:dmarc@amal.se; ruf=mailto:fa54105b@dmarc.mailgun.org,mailto:9e4786c9@inbox.ondmarc.com;";reject;reject;;100;1;-all
+kommun;1493;Mariestad kommun;Mariestad;Västra Götalands län;mariestad.se;True;"v=DMARC1; p=reject; pct=100; ruf=mailto:dmarcmtg1@toreboda.se; rua=mailto:dmarcmtg1@toreboda.se; adkim=s; aspf=s";reject;reject;;100;1;-all
+kommun;1494;Lidköping kommun;Lidköping;Västra Götalands län;lidkoping.se;True;"v=DMARC1;p=reject";reject;reject;;;1;-all
+kommun;1495;Skara kommun;Skara;Västra Götalands län;skara.se;True;"v=DMARC1;p=reject;aspf=r";reject;reject;;;1;-all
+kommun;1496;Skövde kommun;Skövde;Västra Götalands län;skovde.se;True;"v=DMARC1; p=reject; rua=mailto:dmarc_agg@vali.email; pct=0";reject;reject;;0;1;-all
+kommun;1497;Hjo kommun;Hjo;Västra Götalands län;hjo.se;True;"v=DMARC1; p=reject; rua=mailto:dmarc_agg@vali.email; pct=0";reject;reject;;0;1;-all
+kommun;1498;Tidaholm kommun;Tidaholm;Västra Götalands län;tidaholm.se;True;"v=DMARC1; p=reject; fo=1; rua=mailto:it-notifieringar@tidaholm.se; ruf=mailto:it-notifieringar@tidaholm.se";reject;reject;;;1;-all
+kommun;1499;Falköping kommun;Falköping;Västra Götalands län;falkoping.se;True;"v=DMARC1;p=none;rua=mailto:no-reply@falkoping.se";none;none;;;1;~all
+kommun;1715;Kil kommun;Kil;Värmlands län;kil.se;True;"v=DMARC1; p=reject; rua=mailto:dmarc@kil.se";reject;reject;;;1;-all
+kommun;1730;Eda kommun;Eda;Värmlands län;eda.se;True;"v=DMARC1; p=reject; fo=1; rua=mailto:dmarceda@eda.se,mailto:dmarc@eda.se; ruf=mailto:dmarc@eda.se;";reject;reject;;;1;-all
+kommun;1737;Torsby kommun;Torsby;Värmlands län;torsby.se;True;"v=DMARC1; p=reject; rua=mailto:dmarc@torsby.se; ruf=mailto:dmarc@torsby.se; fo=s";reject;reject;;;1;-all
+kommun;1760;Storfors kommun;Storfors;Värmlands län;storfors.se;True;"v=DMARC1; p=reject; rua=mailto:dmarc@kristinehamn.se; ruf=mailto:dmarc@kristinehamn.se;";reject;reject;;;1;-all
+kommun;1761;Hammarö kommun;Hammarö;Värmlands län;hammaro.se;True;"v=DMARC1; p=reject; rua=mailto:5f8d6a929459c@ag.dmarcly.com; ruf=mailto:5f8d6a929459c@fo.dmarcly.com; sp=none; fo=0;";reject;reject;none;;1;-all
+kommun;1762;Munkfors kommun;Munkfors;Värmlands län;munkfors.se;True;"v=DMARC1; p=reject; sp=reject; rua=mailto:ithelp@munkfors.se; ruf=mailto:ithelp@munkfors.se;";reject;reject;reject;;1;-all
+kommun;1763;Forshaga kommun;Forshaga;Värmlands län;forshaga.se;True;"v=DMARC1; p=reject; rua=mailto:dmarc@forshaga.se";reject;reject;;;1;-all
+kommun;1764;Grums kommun;Grums;Värmlands län;grums.se;True;"v=DMARC1; p=none; rua=mailto:admin.dmarc@grums.se; fo=s";none;none;;;1;~all
+kommun;1765;Årjäng kommun;Årjäng;Värmlands län;arjang.se;True;"v=DMARC1;p=none;rua=mailto:dmarc@arjang.se";none;none;;;1;~all
+kommun;1766;Sunne kommun;Sunne;Värmlands län;sunne.se;True;"v=DMARC1; p=reject; rua=mailto:rua@sunne.se; ruf=mailto:ruf@sunne.se; fo=s;";reject;reject;;;1;-all
+kommun;1780;Karlstad kommun;Karlstad;Värmlands län;karlstad.se;True;"v=DMARC1;p=quarantine;rua=mailto:dmarc_agg@vali.email;";quarantine;quarantine;;;1;-all
+kommun;1781;Kristinehamn kommun;Kristinehamn;Värmlands län;kristinehamn.se;True;"v=DMARC1; p=reject; rua=mailto:dmarc@kristinehamn.se; ruf=mailto:dmarc@kristinehamn.se;";reject;reject;;;1;-all
+kommun;1782;Filipstad kommun;Filipstad;Värmlands län;filipstad.se;True;"v=DMARC1; p=reject";reject;reject;;;1;-all
+kommun;1783;Hagfors kommun;Hagfors;Värmlands län;hagfors.se;True;"v=DMARC1; p=quarantine; rua=mailto:dmarc@hagfors.se";quarantine;quarantine;;;1;~all
+kommun;1784;Arvika kommun;Arvika;Värmlands län;arvika.se;True;"v=DMARC1; p=reject; rua=mailto:dmarc@arvika.se; ruf=mailto:dmarc@arvika.se; fo=1;";reject;reject;;;1;-all
+kommun;1785;Säffle kommun;Säffle;Värmlands län;saffle.se;True;"v=DMARC1;p=none;rua=mailto:dmarcrapporter@saffle.se;ruf=mailto:dmarcrapporter@saffle.se";none;none;;;1;-all
+kommun;1814;Lekeberg kommun;Lekeberg;Örebro län;lekeberg.se;True;"v=DMARC1; p=none; rua=mailto:dmarc.rua@lekeberg; ruf=mailto:dmarc.ruf@lekeberg.se; fo=s;";none;none;;;1;-all
+kommun;1860;Laxå kommun;Laxå;Örebro län;laxa.se;True;"v=DMARC1; p=none; rua=mailto:dmarc.rua@laxa.se; ruf=mailto:dmarc.ruf@laxa.se; fo=s;";none;none;;;1;-all
+kommun;1861;Hallsberg kommun;Hallsberg;Örebro län;hallsberg.se;True;"v=DMARC1; p=none; rua=mailto:dmarc.rua@.hallsberg.se; ruf=mailto:dmarc.ruf@.hallsberg.se; fo=s;";none;none;;;1;-all
+kommun;1862;Degerfors kommun;Degerfors;Örebro län;degerfors.se;True;"v=DMARC1; p=quarantine; pct=100; ruf=mailto:it@degerfors.se; rua=mailto:it@degerfors.se; adkim=r; aspf=r; fo=1; ri=3600";quarantine;quarantine;;100;1;-all
+kommun;1863;Hällefors kommun;Hällefors;Örebro län;hellefors.se;True;"v=DMARC1; p=quarantine; rua=mailto:security@hellefors.se;";quarantine;quarantine;;;1;-all
+kommun;1864;Ljusnarsberg kommun;Ljusnarsberg;Örebro län;ljusnarsberg.se;True;"v=DMARC1; p=reject; rua=mailto:dmarc.rua@ljusnarsberg.se; ruf=mailto:dmarc.ruf@ljusnarsberg.se; fo=1;";reject;reject;;;1;-all
+kommun;1880;Örebro kommun;Örebro;Örebro län;orebro.se;True;"v=DMARC1;p=none;pct=100;rua=mailto:dmarc-rua@orebro.se;ruf=mailto:dmarc-ruf@orebro.se;fo=1";none;none;;100;1;-all
+kommun;1881;Kumla kommun;Kumla;Örebro län;kumla.se;True;"v=DMARC1; p=quarantine; pct=25; rua=mailto:dmarcreports@kumla.se";quarantine;quarantine;;25;1;-all
+kommun;1882;Askersund kommun;Askersund;Örebro län;askersund.se;True;"v=DMARC1; p=none; rua=mailto:dmarc.rua@askersund.se; ruf=mailto:dmarc.ruf@askersund.se; fo=s;";none;none;;;1;-all
+kommun;1883;Karlskoga kommun;Karlskoga;Örebro län;karlskoga.se;True;"v=DMARC1; p=quarantine; sp=none; rua=mailto:dmarc_report@karlskoga.se,mailto:e9d5ee70@inbox.ondmarc.com; ruf=mailto:dmarc_report@karlskoga.se, mailto:e9d5ee70@inbox.ondmarc.com; adkim=r; aspf=r; fo=1; ri=3600";quarantine;quarantine;none;;1;-all
+kommun;1884;Nora kommun;Nora;Örebro län;nora.se;True;"v=DMARC1; p=none; sp=none; rua=mailto:it-nora@nora.se; ruf=mailto:it-nora@nora.se; rf=afrf; pct=100; ri=604800";none;none;none;100;1;~all
+kommun;1885;Lindesberg kommun;Lindesberg;Örebro län;lindesberg.se;True;"v=DMARC1; p=reject; rua=mailto:g85hwmmbf3@rua.powerdmarc.com; ruf=mailto:dmarcreports@lindesberg.se; fo=1;";reject;reject;;;1;-all
+kommun;1904;Skinnskatteberg kommun;Skinnskatteberg;Västmanlands län;skinnskatteberg.se;True;"v=DMARC1; p=none; rua=mailto:dmarc@skinnskatteberg.se;";none;none;;;1;~all
+kommun;1907;Surahammar kommun;Surahammar;Västmanlands län;surahammar.se;True;"v=DMARC1; p=reject; rua=mailto:3ivjptz8l6@rua.powerdmarc.com; ruf=mailto:3ivjptz8l6@ruf.powerdmarc.com; fo=1;";reject;reject;;;1;~all
+kommun;1960;Kungsör kommun;Kungsör;Västmanlands län;kungsor.se;True;"v=DMARC1; p=none; rua=mailto:3ivjptz8l6@rua.powerdmarc.com; ruf=mailto:3ivjptz8l6@ruf.powerdmarc.com; fo=1;";none;none;;;1;~all
+kommun;1961;Hallstahammar kommun;Hallstahammar;Västmanlands län;hallstahammar.se;True;"v=DMARC1; p=quarantine; rua=mailto:dmarc_agg@vali.email,mailto:dmarc@hallstahammar.se; ruf=mailto:dmarc@hallstahammar.se";quarantine;quarantine;;;1;-all
+kommun;1962;Norberg kommun;Norberg;Västmanlands län;norberg.se;True;"v=DMARC1; p=none; ruf=mailto:it-service@norberg.se";none;none;;;1;-all
+kommun;1980;Västerås kommun;Västerås;Västmanlands län;vasteras.se;True;"v=DMARC1; p=none; pct=100; ruf=mailto:hostmaster@vasteras.se; fo=1";none;none;;100;1;~all
+kommun;1981;Sala kommun;Sala;Västmanlands län;sala.se;True;"v=DMARC1; p=none; pct=100; rua=mailto:re+rqfn9zkw7bg@dmarc.postmarkapp.com; sp=none; aspf=r";none;none;none;100;1;~all
+kommun;1982;Fagersta kommun;Fagersta;Västmanlands län;fagersta.se;True;"v=DMARC1; p=none; ruf=mailto:it-service@fagersta.se";none;none;;;1;-all
+kommun;1983;Köping kommun;Köping;Västmanlands län;koping.se;True;"v=DMARC1; p=none; rua=mailto:3ivjptz8l6@rua.powerdmarc.com; ruf=mailto:3ivjptz8l6@ruf.powerdmarc.com; fo=1;";none;none;;;1;~all
+kommun;1984;Arboga kommun;Arboga;Västmanlands län;arboga.se;True;"v=DMARC1; p=none; rua=mailto:3ivjptz8l6@rua.powerdmarc.com; ruf=mailto:3ivjptz8l6@ruf.powerdmarc.com; fo=1;";none;none;;;1;~all
+kommun;2021;Vansbro kommun;Vansbro;Dalarnas län;vansbro.se;True;"v=DMARC1; p=reject; rua=mailto:dchcfpxs@ag.eu.dmarcian.com;";reject;reject;;;1;-all
+kommun;2023;Malung-Sälen kommun;Malung-Sälen;Dalarnas län;malung-salen.se;True;"v=DMARC1; p=none;";none;none;;;1;-all
+kommun;2026;Gagnef kommun;Gagnef;Dalarnas län;gagnef.se;True;"v=DMARC1; p=quarantine; fo=1; rua=mailto:dmarc-rua@gagnef.se; ruf=mailto:dmarc-ruf@gagnef.se;";quarantine;quarantine;;;1;-all
+kommun;2029;Leksand kommun;Leksand;Dalarnas län;leksand.se;True;"v=DMARC1; p=reject; pct=100; rua=mailto:b5s0aho7@rua.eu.dmarcmanager.app; sp=none; aspf=r;";reject;reject;none;100;1;-all
+kommun;2031;Rättvik kommun;Rättvik;Dalarnas län;rattvik.se;True;"v=DMARC1; p=reject; rua=mailto:owhs0mzvme@rua.powerdmarc.com; ruf=mailto:dmarc@rattvik.se; fo=1; aspf=r;";reject;reject;;;1;-all
+kommun;2034;Orsa kommun;Orsa;Dalarnas län;orsa.se;True;"v=DMARC1; p=none; pct=100; rua=mailto:dmarc-aggr@mora.se,mailto:dmarc_agg@vali.email; ruf=mailto:dmarc-fail@mora.se; adkim=s; aspf=s;";none;none;;100;1;-all
+kommun;2039;Älvdalen kommun;Älvdalen;Dalarnas län;alvdalen.se;True;"v=DMARC1; p=none; pct=100; rua=mailto:dmarc-aggr@mora.se,mailto:dmarc_agg@vali.email; ruf=mailto:dmarc-fail@mora.se; adkim=s; aspf=s;";none;none;;100;1;-all
+kommun;2061;Smedjebacken kommun;Smedjebacken;Dalarnas län;smedjebacken.se;True;"v=DMARC1;p=none;pct=100;rua=mailto:dmarc@smedjebacken.se";none;none;;100;1;-all
+kommun;2062;Mora kommun;Mora;Dalarnas län;mora.se;True;"v=DMARC1; p=none; pct=100; rua=mailto:dmarc-aggr@mora.se,mailto:dmarc_agg@vali.email; ruf=mailto:dmarc-fail@mora.se; adkim=s; aspf=s;";none;none;;100;1;-all
+kommun;2080;Falun kommun;Falun;Dalarnas län;falun.se;True;"v=DMARC1;p=none";none;none;;;1;~all
+kommun;2081;Borlänge kommun;Borlänge;Dalarnas län;borlange.se;True;"v=DMARC1; p=quarantine; pct=100; rua=mailto:re+hzxjs90k2ky@dmarc.postmarkapp.com; aspf=r;";quarantine;quarantine;;100;1;-all
+kommun;2082;Säter kommun;Säter;Dalarnas län;sater.se;True;"v=DMARC1; p=quarantine; pct=100; rua=mailto:re+uudaig07ajd@dmarc.postmarkapp.com; aspf=r;";quarantine;quarantine;;100;1;-all
+kommun;2083;Hedemora kommun;Hedemora;Dalarnas län;hedemora.se;True;"v=DMARC1;p=reject;sp=reject;pct=100;rua=mailto:dmarc@hedemora.se;ruf=mailto:dmarc@hedemora.se;ri=86400;aspf=r;adkim=r;fo=1";reject;reject;reject;100;1;-all
+kommun;2084;Avesta kommun;Avesta;Dalarnas län;avesta.se;True;"v=DMARC1; p=reject; aspf=r";reject;reject;;;1;-all
+kommun;2085;Ludvika kommun;Ludvika;Dalarnas län;ludvika.se;True;"v=DMARC1; p=none; pct=100; rua=mailto:dmarc@ludvika.se";none;none;;100;1;-all
+kommun;2101;Ockelbo kommun;Ockelbo;Gävleborgs län;ockelbo.se;True;"v=DMARC1; p=reject; sp=reject";reject;reject;reject;;1;-all
+kommun;2104;Hofors kommun;Hofors;Gävleborgs län;hofors.se;True;"v=DMARC1; p=quarantine; sp=quarantine; pct=100; aspf=r; rua=mailto:registry@hofors.se";quarantine;quarantine;quarantine;100;1;-all
+kommun;2121;Ovanåker kommun;Ovanåker;Gävleborgs län;ovanaker.se;True;"v=DMARC1; p=reject; rua=mailto:dmarc@ovanaker.se; aspf=r";reject;reject;;;1;-all
+kommun;2132;Nordanstig kommun;Nordanstig;Gävleborgs län;nordanstig.se;True;"v=DMARC1; p=quarantine; fo=1; rua=mailto:dmarc@nordanstig.se";quarantine;quarantine;;;1;-all
+kommun;2161;Ljusdal kommun;Ljusdal;Gävleborgs län;ljusdal.se;True;"v=DMARC1; p=quarantine; rua=mailto:postmaster@ljusdal.se; ruf=mailto:spam@ljusdal.se";quarantine;quarantine;;;1;~all
+kommun;2180;Gävle kommun;Gävle;Gävleborgs län;gavle.se;True;"v=DMARC1; p=reject; sp=reject";reject;reject;reject;;1;-all
+kommun;2181;Sandviken kommun;Sandviken;Gävleborgs län;sandviken.se;True;"v=DMARC1; p=reject; pct=100; aspf=r; rua=mailto:dmarc@sandviken.se";reject;reject;;100;1;-all
+kommun;2182;Söderhamn kommun;Söderhamn;Gävleborgs län;soderhamn.se;True;"v=DMARC1; p=reject; pct=100; rua=mailto:re+wkv5c5djavl@dmarc.postmarkapp.com; sp=reject; aspf=r;";reject;reject;reject;100;1;-all
+kommun;2183;Bollnäs kommun;Bollnäs;Gävleborgs län;bollnas.se;True;"v=DMARC1; p=reject; rua=mailto:dmarc@bollnas.se; sp=none;";reject;reject;none;;1;-all
+kommun;2184;Hudiksvall kommun;Hudiksvall;Gävleborgs län;hudiksvall.se;True;"v=DMARC1; p=quarantine; fo=1; rua=mailto:dmarc@hudiksvall.se";quarantine;quarantine;;;1;-all
+kommun;2260;Ånge kommun;Ånge;Västernorrlands län;ange.se;True;"v=DMARC1;p=quarantine; rua=mailto:dmarcreports@ange.se; fo=1";quarantine;quarantine;;;1;-all
+kommun;2262;Timrå kommun;Timrå;Västernorrlands län;timra.se;True;"v=DMARC1; p=quarantine; rua=mailto:dmarcreport@timra.se; ruf=mailto:dmarcfailurereport@timra.se; fo=1";quarantine;quarantine;;;1;-all
+kommun;2280;Härnösand kommun;Härnösand;Västernorrlands län;harnosand.se;True;"v=DMARC1; p=reject";reject;reject;;;1;-all
+kommun;2281;Sundsvall kommun;Sundsvall;Västernorrlands län;sundsvall.se;True;"v=DMARC1;p=quarantine;rua=mailto:dmarcreports@sundsvall.se;fo=1";quarantine;quarantine;;;1;-all
+kommun;2282;Kramfors kommun;Kramfors;Västernorrlands län;kramfors.se;True;"v=DMARC1; p=quarantine; rua=mailto:rua-dmarc@kramfors.se; ruf=mailto:ruf-dmarc@kramfors.se; sp=quarantine; fo=1";quarantine;quarantine;quarantine;;1;~all
+kommun;2283;Sollefteå kommun;Sollefteå;Västernorrlands län;solleftea.se;True;"v=DMARC1;p=reject;sp=quarantine;rua=mailto:it.central.sm-driftrapport@solleftea.se;fo=1";reject;reject;quarantine;;1;-all
+kommun;2284;Örnsköldsviks kommun;Örnsköldsvik;Västernorrlands län;ornskoldsvik.se;True;"v=DMARC1; p=quarantine; pct=100; rua=mailto:re+jrylv4vq9bv@dmarc.postmarkapp.com; sp=none; aspf=r;";quarantine;quarantine;none;100;1;~all
+kommun;2303;Ragunda kommun;Ragunda;Jämtlands län;ragunda.se;True;"v=DMARC1;p=reject;rua=mailto:dmarc_agg@vali.email;aspf=s;adkim=s";reject;reject;;;1;-all
+kommun;2305;Bräcke kommun;Bräcke;Jämtlands län;bracke.se;True;"v=DMARC1; p=quarantine; rua=mailto:info@bracke.se; ruf=mailto:info@bracke.se; fo=1:s";quarantine;quarantine;;;1;~all
+kommun;2309;Krokom kommun;Krokom;Jämtlands län;krokom.se;True;"v=DMARC1; p=reject; rua=mailto:dmarc_agg@vali.email; ruf=mailto:dmarc_ruf@krokom.se;";reject;reject;;;1;-all
+kommun;2313;Strömsund kommun;Strömsund;Jämtlands län;stromsund.se;True;"v=DMARC1; p=none; rua=mailto:dmarc@stromsund.se; ruf=mailto:dmarc@stromsund.se; rf=afrf; ri=604800;pct=100";none;none;;100;1;-all
+kommun;2321;Åre kommun;Åre;Jämtlands län;are.se;True;"v=DMARC1; p=quarantine; rua=mailto:rua@are.se; ruf=mailto:ruf@are.se;";quarantine;quarantine;;;1;-all
+kommun;2326;Berg kommun;Berg;Jämtlands län;berg.se;True;"v=DMARC1; p=reject; rua=mailto:rua@berg.se; ruf=mailto:ruf@berg.se; fo=1";reject;reject;;;1;-all
+kommun;2361;Härjedalen kommun;Härjedalen;Jämtlands län;herjedalen.se;True;"v=DMARC1; p=reject; rua=mailto:zi07dgwf@ag.eu.dmarcadvisor.com; ruf=mailto:zi07dgwf@fr.eu.dmarcadvisor.com; fo=1";reject;reject;;;1;-all
+kommun;2380;Östersund kommun;Östersund;Jämtlands län;ostersund.se;True;"v=DMARC1; p=none; rua=mailto:report@ostersund.se,mailto:dmarc_agg@vali.email";none;none;;;1;~all
+kommun;2401;Nordmaling kommun;Nordmaling;Västerbottens län;nordmaling.se;True;"v=DMARC1; p=reject; pct=100; ruf=mailto:dmarc@nordmaling.se; rua=mailto:dmarc@nordmaling.se; sp=none; adkim=r; aspf=r";reject;reject;none;100;1;-all
+kommun;2403;Bjurholm kommun;Bjurholm;Västerbottens län;bjurholm.se;True;"v=DMARC1; p=none; rua=mailto:dmarc@bjurholm.se; ruf=mailto:dmarc@bjurholm.se;";none;none;;;1;-all
+kommun;2404;Vindeln kommun;Vindeln;Västerbottens län;vindeln.se;True;"v=DMARC1; p=reject; rua=mailto:dmarc@vindeln.se; ruf=mailto:dmarc@vindeln.se;  fo=1";reject;reject;;;1;-all
+kommun;2409;Robertsfors kommun;Robertsfors;Västerbottens län;robertsfors.se;True;"v=DMARC1; p=reject; sp=reject; pct=100; rua=mailto:dmarc_rua@robertsfors.se; ruf=mailto:dmarc_ruf@robertsfors.se; adkim=r; aspf=r";reject;reject;reject;100;1;-all
+kommun;2417;Norsjö kommun;Norsjö;Västerbottens län;norsjo.se;True;"v=DMARC1; p=reject; rua=mailto:ngdt8e1m@rua.excedo.services;";reject;reject;;;1;-all
+kommun;2418;Malå kommun;Malå;Västerbottens län;mala.se;True;"v=DMARC1;p=reject;sp=quarantine;pct=100;adkim=r;aspf=r;fo=1;ri=86400;rua=mailto:dmarc@mala.se";reject;reject;quarantine;100;1;-all
+kommun;2421;Storuman kommun;Storuman;Västerbottens län;storuman.se;True;"v=DMARC1; p=reject; rua=mailto:larm@lycksele.se;";reject;reject;;;1;-all
+kommun;2422;Sorsele kommun;Sorsele;Västerbottens län;sorsele.se;True;"v=DMARC1;p=quarantine;pct=100;rua=mailto:dmarc@sorsele.se;ruf=mailto:dmarc-failure@sorsele.se;fo=0:1;aspf=r;ri=86400;sp=quarantine";quarantine;quarantine;quarantine;100;1;-all
+kommun;2425;Dorotea kommun;Dorotea;Västerbottens län;dorotea.se;True;"v=DMARC1; p=quarantine; rua=mailto:dmarc@dorotea.se; sp=quarantine;";quarantine;quarantine;quarantine;;1;-all
+kommun;2460;Vännäs kommun;Vännäs;Västerbottens län;vannas.se;True;"v=DMARC1; p=reject; pct=100; ruf=mailto:dmarc@vannas.se; rua=mailto:dmarc@vannas.se; adkim=r; aspf=r";reject;reject;;100;1;-all
+kommun;2462;Vilhelmina kommun;Vilhelmina;Västerbottens län;vilhelmina.se;True;"v=DMARC1; p=quarantine; rua=mailto:dmarc@vilhelmina.se; ruf=mailto:dmarc@vilhelmina.se; fo=1;";quarantine;quarantine;;;1;-all
+kommun;2463;Åsele kommun;Åsele;Västerbottens län;asele.se;True;"v=DMARC1; p=reject; rua=mailto:dmarc@asele.se;";reject;reject;;;1;-all
+kommun;2480;Umeå kommun;Umeå;Västerbottens län;umea.se;True;"v=DMARC1; p=reject; rua=mailto:ojkvntm0@ag.eu.dmarcadvisor.com;";reject;reject;;;1;-all
+kommun;2481;Lycksele kommun;Lycksele;Västerbottens län;lycksele.se;True;"v=DMARC1; p=reject; rua=mailto:larm@lycksele.se;";reject;reject;;;1;-all
+kommun;2482;Skellefteå kommun;Skellefteå;Västerbottens län;skelleftea.se;True;"v=DMARC1; p=reject; ruf=mailto:dmarc@skelleftea.se; rua=mailto:dmarc@skelleftea.se; fo=1";reject;reject;;;1;-all
+kommun;2505;Arvidsjaur kommun;Arvidsjaur;Norrbottens län;arvidsjaur.se;True;"v=DMARC1; p=quarantine; sp=quarantine; rua=mailto:dmarc.reports@arvidsjaur.se!10m; ruf=mailto:dmarc.reports@arvidsjaur.se!10m; rf=afrf; pct=100; ri=604800";quarantine;quarantine;quarantine;100;1;-all
+kommun;2506;Arjeplog kommun;Arjeplog;Norrbottens län;arjeplog.se;True;"v=DMARC1; p=quarantine; sp=quarantine; rua=mailto:dmarcreports@arjeplog.se!10m; ruf=mailto:dmarcreports@arjeplog.se!10m; rf=afrf; pct=100; ri=604800";quarantine;quarantine;quarantine;100;1;-all
+kommun;2510;Jokkmokk kommun;Jokkmokk;Norrbottens län;jokkmokk.se;True;"v=DMARC1;p=quarantine;sp=none;pct=100;rua=mailto:nsadmin@jokkmokk.se;ruf=mailto:nsadmin@jokkmokk.se;ri=86400;fo=1;";quarantine;quarantine;none;100;1;~all
+kommun;2513;Överkalix kommun;Överkalix;Norrbottens län;overkalix.se;True;"v=DMARC1; p=none; rua=mailto:dmarc@overkalix.uriports.com; ruf=mailto:dmarc@overkalix.uriports.com; fo=1:d:s";none;none;;;1;~all
+kommun;2514;Kalix kommun;Kalix;Norrbottens län;kalix.se;True;"v=DMARC1;p=quarantine;sp=none;adkim=r;aspf=r;rua=mailto:dmarcreports@kalix.se;ruf=mailto:dmarcreports@kalix.se;fo=1";quarantine;quarantine;none;;1;~all
+kommun;2518;Övertorneå kommun;Övertorneå;Norrbottens län;overtornea.se;True;"v=DMARC1; p=none;";none;none;;;1;~all
+kommun;2521;Pajala kommun;Pajala;Norrbottens län;pajala.se;True;"v=DMARC1; p=quarantine; pct=100; rua=mailto:dmarc.rua@pajala.se; fo=1";quarantine;quarantine;;100;1;-all
+kommun;2523;Gällivare kommun;Gällivare;Norrbottens län;gellivare.se;True;"v=DMARC1; p=none; sp=none; rua=mailto:dmarc.reports@gallivare.se!10m; ruf=mailto:dmarc.reports@gallivare.se!10m; rf=afrf; pct=100; ri=604800";none;none;none;100;1;~all
+kommun;2560;Älvsbyn kommun;Älvsbyn;Norrbottens län;alvsbyn.se;True;;saknas;;;;1;-all
+kommun;2580;Luleå kommun;Luleå;Norrbottens län;lulea.se;True;"v=DMARC1; p=none; rua=mailto:dmarc@lk-dmarc.uriports.com; ruf=mailto:dmarc@lk-dmarc.uriports.com;fo=1:d:s";none;none;;;1;-all
+kommun;2581;Piteå kommun;Piteå;Norrbottens län;pitea.se;True;"v=DMARC1; p=quarantine; sp=quarantine; adkim=r; aspf=r; rua=mailto:dmarcreports@pitea.se,mailto:dmarc@4yug6ukp.uriports.com; ruf=mailto:dmarcreports@pitea.se!10m,mailto:dmarc@4yug6ukp.uriports.com; fo=1:d:s;";quarantine;quarantine;quarantine;;1;-all
+kommun;2582;Boden kommun;Boden;Norrbottens län;boden.se;True;"v=DMARC1; p=reject; sp=none";reject;reject;none;;1;-all
+kommun;2583;Haparanda kommun;Haparanda;Norrbottens län;haparanda.se;True;"v=DMARC1; p=quarantine; sp=quarantine; rua=mailto:dmarc@haparanda.se; ruf=mailto:dmarc@haparanda.se; rf=afrf; pct=100";quarantine;quarantine;quarantine;100;1;~all
+kommun;2584;Kiruna kommun;Kiruna;Norrbottens län;kiruna.se;True;"v=DMARC1; p=none; rua=mailto:dmarc@4hk7u0pc.uriports.com; ruf=mailto:dmarc@4hk7u0pc.uriports.com; fo=1:d:s";none;none;;;1;-all
+region;01;Region Stockholm;Region Stockholm;Stockholms län;regionstockholm.se;True;"v=DMARC1; p=none; rua=mailto:dmarc.rlk@regionstockholm.se; pct=100; ri=86400";none;none;;100;1;-all
+region;03;Region Uppsala;Region Uppsala;Uppsala län;regionuppsala.se;True;"v=DMARC1; p=none; pct=100; rua=mailto:dmarcreports@regionuppsala.se; fo=1";none;none;;100;1;-all
+region;04;Region Sörmland;Region Sörmland;Södermanlands län;regionsormland.se;True;"v=DMARC1; p=reject; rua=mailto:dmarc_agg@vali.email;";reject;reject;;;1;-all
+region;05;Region Östergötland;Region Östergötland;Östergötlands län;regionostergotland.se;True;"v=DMARC1; p=reject; sp=reject; rua=mailto:dmarc@regionostergotland.se; ruf=mailto:dmarc@regionostergotland.se;";reject;reject;reject;;1;-all
+region;06;Region Jönköpings län;Region Jönköpings län;Jönköpings län;rjl.se;True;"v=DMARC1; p=reject; rua=mailto:4bynlpis@rua.excedo.services;";reject;reject;;;1;-all
+region;07;Region Kronoberg;Region Kronoberg;Kronobergs län;regionkronoberg.se;True;"v=DMARC1; p=reject; rua=mailto:dmarc@kronoberg.se; ruf=mailto:dmarc@kronoberg.se";reject;reject;;;1;-all
+region;08;Region Kalmar län;Region Kalmar län;Kalmar län;regionkalmar.se;True;"v=DMARC1; p=reject; rua=mailto:662778ea55fda@ag.dmarcly.com; ruf=mailto:662778ea55fda@fo.dmarcly.com; sp=reject; fo=1;";reject;reject;reject;;1;-all
+region;09;Region Gotland;Region Gotland;Gotlands län;gotland.se;True;"v=DMARC1; p=none; rua=mailto:spam@gotland.se;";none;none;;;1;-all
+region;10;Region Blekinge;Region Blekinge;Blekinge län;regionblekinge.se;True;"v=DMARC1;p=quarantine;rua=mailto:regionblekinge.se@rua.dmarcdkim.io,mailto:dmarc@regionblekinge.se,mailto:ecd1254683@rua.easydmarc.eu;ruf=mailto:regionblekinge.se@ruf.dmarcdkim.io;adkim=r;aspf=r;ri=3600;fo=1:d:s";quarantine;quarantine;;;1;~all
+region;12;Region Skåne;Region Skåne;Skåne län;skane.se;True;"v=DMARC1;p=none;rua=mailto:dmarc_agg@vali.email";none;none;;;1;-all
+region;13;Region Halland;Region Halland;Hallands län;regionhalland.se;True;"v=DMARC1; p=none; rua=mailto:dmarcreports@regionhalland.se";none;none;;;1;-all
+region;14;Västra Götalandsregionen;Västra Götalandsregionen;Västra Götalands län;vgregion.se;True;"v=DMARC1; p=reject; rua=mailto:dmarc@vgregion.se";reject;reject;;;1;-all
+region;17;Region Värmland;Region Värmland;Värmlands län;regionvarmland.se;True;"v=DMARC1; p=reject; rua=mailto:collaboration-alert@regionvarmland.se";reject;reject;;;1;-all
+region;18;Region Örebro län;Region Örebro län;Örebro län;regionorebrolan.se;True;"v=DMARC1; p=reject; rua=mailto:admin.reports@regionorebrolan.se";reject;reject;;;1;~all
+region;19;Region Västmanland;Region Västmanland;Västmanlands län;regionvastmanland.se;True;"v=DMARC1;p=quarantine;sp=none;rua=mailto:rua.dmarc@regionvastmanland.se;ruf=mailto:ruf.dmarc@regionvastmanland.se";quarantine;quarantine;none;;1;-all
+region;20;Region Dalarna;Region Dalarna;Dalarnas län;regiondalarna.se;True;"v=DMARC1;p=reject;rua=mailto:dmarc_agg@vali.email,mailto:dmarc@regiondalarna.se;ruf=mailto:dmarc@regiondalarna.se;fo=1;";reject;reject;;;1;~all
+region;21;Region Gävleborg;Region Gävleborg;Gävleborgs län;regiongavleborg.se;True;"v=DMARC1; p=none; sp=none; pct=100; rua=mailto:dmarc@regiongavleborg.se;ruf=mailto:dmarc@regiongavleborg.se;ri=86400; aspf=s;adkim=s;fo=1;";none;none;none;100;1;-all
+region;22;Region Västernorrland;Region Västernorrland;Västernorrlands län;rvn.se;True;"v=DMARC1;p=none;rua=mailto:dmarc_agg@vali.email";none;none;;;1;-all
+region;23;Region Jämtland Härjedalen;Region Jämtland Härjedalen;Jämtlands län;regionjh.se;True;"v=DMARC1; p=quarantine; rua=mailto:dmarc_agg@vali.email;";quarantine;quarantine;;;1;-all
+region;24;Region Västerbotten;Region Västerbotten;Västerbottens län;regionvasterbotten.se;True;"v=DMARC1; p=quarantine; rua=mailto:dmarc_agg@vali.email,mailto:DMARC-Report@regionvasterbotten.se; ruf=mailto:DMARC-Report@regionvasterbotten.se";quarantine;quarantine;;;1;-all
+region;25;Region Norrbotten;Region Norrbotten;Norrbottens län;norrbotten.se;True;"v=DMARC1;p=reject;sp=reject;rua=mailto:dmarclog@norrbotten.se;fo=1;ri=604800";reject;reject;reject;;1;-all
