@@ -1,0 +1,48 @@
+grupp;namn;antal_webbplatser;stoppar_inte_falska_mejl;andel_procent;saknar_dmarc;andel_procent;saknar_spf;andel_procent;saknar_csp;andel_procent;saknar_minst_tre_av_fem_huvuden;andel_procent
+alla;Alla webbplatser;6839;5815;85;2979;44;1273;19;5409;79;4925;72
+lan;Stockholms län;1229;1006;82;468;38;218;18;883;72;796;65
+lan;Västra Götalands län;740;619;84;317;43;140;19;598;81;527;71
+lan;Skåne län;699;582;83;304;43;110;16;550;79;492;70
+lan;Östergötlands län;214;194;91;105;49;44;21;173;81;159;74
+lan;Jönköpings län;190;157;83;78;41;20;11;151;79;139;73
+lan;Hallands län;184;159;86;79;43;28;15;142;77;134;73
+lan;Uppsala län;157;131;83;64;41;28;18;125;80;108;69
+lan;Södermanlands län;145;129;89;84;58;24;17;121;83;108;74
+lan;Västmanlands län;135;115;85;62;46;21;16;111;82;105;78
+lan;Örebro län;130;111;85;63;48;32;25;105;81;103;79
+lan;Värmlands län;125;115;92;55;44;28;22;103;82;88;70
+lan;Dalarnas län;120;103;86;51;42;24;20;99;82;92;77
+lan;Västerbottens län;106;95;90;56;53;20;19;90;85;85;80
+lan;Kalmar län;104;91;88;46;44;29;28;82;79;78;75
+lan;Norrbottens län;103;93;90;44;43;20;19;85;83;77;75
+lan;Gävleborgs län;103;93;90;56;54;27;26;87;84;77;75
+lan;Kronobergs län;88;79;90;37;42;17;19;76;86;65;74
+lan;Västernorrlands län;75;63;84;39;52;14;19;58;77;55;73
+lan;Blekinge län;50;42;84;19;38;8;16;40;80;41;82
+bransch;Detaljhandel;2782;2389;86;1069;38;509;18;1972;71;1773;64
+bransch;Partihandel;1908;1550;81;800;42;263;14;1565;82;1427;75
+bransch;Specialiserat byggande;229;210;92;139;61;65;28;211;92;190;83
+bransch;Livsmedel;198;179;90;100;51;47;24;167;84;161;81
+bransch;Reparation;166;145;87;90;54;45;27;145;87;137;83
+bransch;Konsulter inom ledning;102;91;89;57;56;25;25;91;89;83;81
+bransch;Annan tillverkning;100;84;84;44;44;18;18;80;80;74;74
+bransch;Hår, skönhet och andra tjänster;92;83;90;46;50;26;28;84;91;75;82
+bransch;Möbler;80;73;91;49;61;15;19;70;88;63;79
+bransch;Arkitekter och teknikkonsulter;79;67;85;48;61;17;22;75;95;69;87
+bransch;Restaurang och kafé;72;63;88;38;53;23;32;66;92;61;85
+bransch;Hälso- och sjukvård;71;64;90;40;56;16;23;65;92;60;85
+omsattning;Under 5 miljoner kr;2945;2623;89;1484;50;761;26;2325;79;2155;73
+omsattning;5 till 20 miljoner kr;2190;1923;88;957;44;363;17;1745;80;1611;74
+omsattning;20 till 50 miljoner kr;915;723;79;325;36;101;11;730;80;635;69
+omsattning;50 till 200 miljoner kr;789;546;69;213;27;48;6;609;77;524;66
+plattform;WordPress;2654;2275;86;1155;44;397;15;2468;93;2372;89
+plattform;Annan eller okänd;2145;1748;81;944;44;359;17;1814;85;1549;72
+plattform;Shopify;651;569;87;143;22;112;17;15;2;7;1
+plattform;One.com;302;294;97;280;93;232;77;302;100;302;100
+plattform;Wix;215;202;94;144;67;66;31;215;100;215;100
+plattform;Squarespace;138;122;88;81;59;29;21;138;100;50;36
+plattform;Abicart/Textalk;119;105;88;40;34;7;6;117;98;117;98
+plattform;Quickbutik;87;72;83;33;38;24;28;4;5;3;3
+plattform;Webflow;58;47;81;28;48;12;21;45;78;45;78
+plattform;Hemsida24;56;54;96;44;79;19;34;56;100;56;100
+plattform;Wikinggruppen;55;53;96;13;24;0;0;1;2;1;2

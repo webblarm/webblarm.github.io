@@ -1,0 +1,21 @@
+grupp;namn;antal_webbplatser;stoppar_inte_falska_mejl;andel_procent;saknar_dmarc;andel_procent;saknar_spf;andel_procent;saknar_csp;andel_procent;saknar_minst_tre_av_fem_huvuden;andel_procent
+alla;Alla webbutiker;3225;2756;85;1126;35;446;14;2144;66;1928;60
+plattform;WooCommerce;1282;1112;87;505;39;171;13;1195;93;1142;89
+plattform;Shopify;651;569;87;143;22;112;17;15;2;7;1
+plattform;Annan eller okänd;447;336;75;141;32;46;10;336;75;277;62
+plattform;Wix;137;130;95;87;64;39;28;137;100;137;100
+plattform;Squarespace;121;106;88;70;58;21;17;121;100;34;28
+plattform;Abicart/Textalk;119;105;88;40;34;7;6;117;98;117;98
+plattform;Quickbutik;87;72;83;33;38;24;28;4;5;3;3
+plattform;Wikinggruppen;55;53;96;13;24;0;0;1;2;1;2
+plattform;StarWeb;49;45;92;12;24;0;0;0;0;0;0
+plattform;Magento;43;26;60;5;12;3;7;29;67;19;44
+plattform;PrestaShop;42;40;95;12;29;2;5;40;95;42;100
+plattform;WordPress utan WooCommerce;42;38;90;19;45;7;17;30;71;29;69
+plattform;Norce/Jetshop;38;31;82;7;18;2;5;19;50;21;55
+plattform;Webnode;33;25;76;4;12;1;3;33;100;33;100
+plattform;Hemsida24;31;30;97;24;77;9;29;31;100;31;100
+omsattning;Under 5 miljoner kr;1373;1231;90;557;41;271;20;869;63;794;58
+omsattning;5 till 20 miljoner kr;1092;954;87;386;35;122;11;746;68;686;63
+omsattning;20 till 50 miljoner kr;421;336;80;116;28;35;8;291;69;246;58
+omsattning;50 till 200 miljoner kr;339;235;69;67;20;18;5;238;70;202;60
