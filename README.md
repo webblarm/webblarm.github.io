@@ -1,6 +1,6 @@
 # WebbLarm open data
 
-Three measurements of email and website security in Sweden (2026) as CSV files, and `dmarc-check.sh`, a small script that reads MX, SPF and DMARC for a domain.
+Five measurements of email and website security in Sweden (2026) as CSV files, and `dmarc-check.sh`, a small script that reads MX, SPF and DMARC for a domain.
 
 - Read it as a page: https://webblarm.github.io
 - Data: [`data/`](data)
